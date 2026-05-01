@@ -1,0 +1,10 @@
+{
+  "name": "satellite-oracle-sim",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^13.3.0",
+    "yargs": "^17.7.2"
+  }
+}
